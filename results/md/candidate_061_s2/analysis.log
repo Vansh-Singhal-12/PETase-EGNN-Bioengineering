@@ -1,0 +1,11 @@
+candidate_061_s2: 300 frames, 30.0 ns total; analysing 250 frames after 5.0 ns
+
+RMSD (backbone)           2.05 +/- 0.18 A   (max 2.50; drift +0.013 A/ns)
+Radius of gyration        17.24 +/- 0.08 A
+SASA                      112.8 nm^2
+RMSF (mean / max)         1.10 / 7.03 A (max at real position 29)
+Ser OG - His NE2          4.61 +/- 1.40 A
+His ND1 - Asp OD          2.92 +/- 0.37 A
+Triad intact (<= 3.5 A)   27% of frames
+
+Wrote candidate_061_s2_timeseries.csv, candidate_061_s2_rmsf.csv, candidate_061_s2_summary.json in results\md\candidate_061_s2

@@ -5,6 +5,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--data-root", required=True)
 ap.add_argument("--names", nargs="*", default=[], help="run names; if omitted, every folder in DATA_ROOT that holds a NAME_traj.dcd is analysed")
 ap.add_argument("--out-root", default=os.path.join("results", "md"))
+ap.add_argument("--reuse", action="store_true", help="skip runs whose NAME_summary.json already exists in the output folder (saves hours)")
 ap.add_argument("--frame-ps", default="100")
 ap.add_argument("--skip-ns", default="5")
 ap.add_argument("--ser", default="132")
@@ -27,12 +28,16 @@ for name in args.names:
     temps = [float(r[3]) for r in rows if len(r) > 3]
     out_dir = os.path.join(args.out_root, name)
     os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "analysis.log"), "w") as lf:
-        rc = subprocess.run([sys.executable, os.path.join(HERE, "analyze_md.py"), "--start", start, "--traj", traj,
-                             "--name", name, "--out-dir", out_dir, "--frame-ps", args.frame_ps, "--skip-ns", args.skip_ns,
-                             "--ser", args.ser, "--asp", args.asp, "--his", args.his], stdout=lf, stderr=subprocess.STDOUT).returncode
-    if rc != 0:
-        print(f"{name}: analysis FAILED - see {os.path.join(out_dir, 'analysis.log')}"); continue
+    summary_path = os.path.join(out_dir, f"{name}_summary.json")
+    if args.reuse and os.path.exists(summary_path):
+        print(f"{name}: reusing existing analysis")
+    else:
+        with open(os.path.join(out_dir, "analysis.log"), "w") as lf:
+            rc = subprocess.run([sys.executable, os.path.join(HERE, "analyze_md.py"), "--start", start, "--traj", traj,
+                                 "--name", name, "--out-dir", out_dir, "--frame-ps", args.frame_ps, "--skip-ns", args.skip_ns,
+                                 "--ser", args.ser, "--asp", args.asp, "--his", args.his], stdout=lf, stderr=subprocess.STDOUT).returncode
+        if rc != 0:
+            print(f"{name}: analysis FAILED - see {os.path.join(out_dir, 'analysis.log')}"); continue
     s = json.load(open(os.path.join(out_dir, f"{name}_summary.json")))
     s["mean_T_K"] = sum(temps) / len(temps)
     summaries[name] = s

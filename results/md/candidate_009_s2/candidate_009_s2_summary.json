@@ -1,0 +1,25 @@
+{
+  "name": "candidate_009_s2",
+  "frames": 300,
+  "total_ns": 30.0,
+  "window_ns": [
+    5.0,
+    30.0
+  ],
+  "rmsd_mean_A": 1.91,
+  "rmsd_sd_A": 0.112,
+  "rmsd_max_A": 2.296,
+  "rmsd_drift_A_per_ns": 0.0041,
+  "rg_mean_A": 17.151,
+  "rg_sd_A": 0.078,
+  "sasa_mean_nm2": 112.23,
+  "rmsf_mean_A": 1.098,
+  "rmsf_max_A": 4.535,
+  "rmsf_max_real_position": 208,
+  "d_SerOG_HisNE2_mean_A": 7.551,
+  "d_SerOG_HisNE2_sd_A": 2.923,
+  "d_HisND1_AspOD_mean_A": 7.503,
+  "d_HisND1_AspOD_sd_A": 3.581,
+  "triad_intact_fraction": 0.04,
+  "triad_cutoff_A": 3.5
+}
