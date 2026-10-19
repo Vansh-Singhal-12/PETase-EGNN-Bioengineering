@@ -1,15 +1,3 @@
-r"""
-gather_md_inputs.py - collect the final MD input structures and build the Colab run queue.
-
-For every candidate in the shortlist file (rule picks, manual picks, negative controls) it copies the right
-structure: NAME_SS.pdb (disulfide rebuilt) if it exists, otherwise NAME_H.pdb. It checks every engineered Cys
-for a proper bond, then writes queue.json (one 30 ns run per candidate, seed 1, groups interleaved so partial
-results stay balanced). A second FAST-PETase replicate is added as the last job (optional extra control).
-WT x3 and FAST-PETase seed 1 are already done and are not queued.
-
-Usage (inside the activated 'dock' environment, from the repo folder):
-  python src\md\gather_md_inputs.py --shortlist results\md_shortlist_final.csv --runs-dir C:\docking\runs --out-dir C:\PETase_md_data\inputs
-"""
 import argparse, csv, json, os, shutil
 import numpy as np
 from Bio.PDB import PDBParser
@@ -21,6 +9,8 @@ ap.add_argument("--out-dir", required=True)
 ap.add_argument("--ns", type=float, default=30)
 ap.add_argument("--offset", type=int, default=28, help="real position = file residue + offset")
 ap.add_argument("--no-extra-fast", action="store_true", help="do not add the second FAST-PETase replicate")
+ap.add_argument("--seeds", type=int, nargs="+", default=[1], help="one job per candidate per seed, e.g. --seeds 1 2")
+ap.add_argument("--queue-name", default="queue.json", help="name of the queue file written into --out-dir")
 args = ap.parse_args()
 os.makedirs(args.out_dir, exist_ok=True)
 NATIVE_CYS = {203, 239, 273, 289}
@@ -72,8 +62,9 @@ order, lists = [], [[r for r in g if "_dst" in r] for g in groups.values()]
 while any(lists):
     for l in lists:
         if l: order.append(l.pop(0))
-for r in order:
-    jobs.append({"name": f"{r['candidate_id']}_s1", "pdb": r["_dst"], "seed": 1, "ns": args.ns, "role": r["role"]})
+for seed in args.seeds:
+    for r in order:
+        jobs.append({"name": f"{r['candidate_id']}_s{seed}", "pdb": r["_dst"], "seed": seed, "ns": args.ns, "role": r["role"]})
 
 if not args.no_extra_fast:
     fh = os.path.join(args.runs_dir, "control_FASTPETase", "control_FASTPETase_H.pdb")
@@ -81,9 +72,9 @@ if not args.no_extra_fast:
         shutil.copy(fh, os.path.join(args.out_dir, "control_FASTPETase_MDinput.pdb"))
         jobs.append({"name": "FASTPETase_rep2", "pdb": "control_FASTPETase_MDinput.pdb", "seed": 2, "ns": args.ns, "role": "control (extra replicate)"})
 
-with open(os.path.join(args.out_dir, "queue.json"), "w") as f:
+with open(os.path.join(args.out_dir, args.queue_name), "w") as f:
     json.dump(jobs, f, indent=1)
-print(f"\n{len(jobs)} jobs written to {os.path.join(args.out_dir, 'queue.json')}; first five: " + ", ".join(j["name"] for j in jobs[:5]))
+print(f"\n{len(jobs)} jobs written to {os.path.join(args.out_dir, args.queue_name)}; first five: " + ", ".join(j["name"] for j in jobs[:5]))
 if warnings:
     print("\nWARNINGS - read these before running anything:")
     for w in warnings: print("  ", w)

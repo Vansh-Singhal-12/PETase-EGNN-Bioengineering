@@ -1,0 +1,7 @@
+candidate_id,role,reason,n_mut,foldx_score,esm_additive_score,drift_flag,touches_90_or_168,mutations
+candidate_030,negative_control,median FoldX (extra negative control),8,9.55278,-11.6443,False,True,T116P;S136E;I168R;S188Q;E231K;S238N;K252L;S290P
+candidate_037,negative_control,median FoldX (extra negative control),9,8.86129,-11.0614,False,False,A65W;T116P;S121E;Q182L;D186H;E231K;S238N;T270E;S290P
+candidate_042,negative_control,median FoldX (extra negative control),9,8.21913,2.0137,False,True,T29M;S58W;R90D;H104M;Q127L;Q182L;E231K;S245P;K252L
+candidate_022,negative_control,median FoldX (extra negative control),7,10.4154,0.1133,False,False,T116P;Q127L;Q182L;E231K;S238N;K252L;S290P
+candidate_027,negative_control,median FoldX (extra negative control),8,9.61291,-1.3214,False,False,T29M;S58W;H104M;Q127L;Q182L;E231K;S245P;K252L
+candidate_023,negative_control,median FoldX (extra negative control),9,10.2428,-13.9203,False,False,T29M;S58W;H104M;T116P;E231K;S238N;S245P;K252L;S290P
