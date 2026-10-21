@@ -14,8 +14,18 @@ queue = json.load(open(os.path.join(base, "inputs", args.queue)))
 stamp = lambda: time.strftime("%H:%M:%S")
 
 def finished(job):
+    """A job is finished when its final file exists AND the log reaches the target length
+    (so a run that finished 30 ns can be extended to 200 ns by queueing it again with a larger ns)."""
     n = job["name"]
-    return os.path.exists(os.path.join(base, "runs", n, f"{n}_final.pdb"))
+    d = os.path.join(base, "runs", n)
+    if not os.path.exists(os.path.join(d, f"{n}_final.pdb")):
+        return False
+    try:
+        lines = [l for l in open(os.path.join(d, f"{n}_log.csv")) if l.strip() and not l.startswith("#")]
+        t_ps = float(lines[-1].split(",")[1])
+    except (OSError, IndexError, ValueError):
+        return True                     # no readable log: keep the old behaviour
+    return t_ps >= job["ns"] * 1000 - 200
 
 todo = [j for j in queue if args.only in j["name"] and not finished(j)]
 print(f"[{stamp()}] {len(queue)} jobs in the queue, {len(todo)} still to do, {args.workers} at a time", flush=True)
