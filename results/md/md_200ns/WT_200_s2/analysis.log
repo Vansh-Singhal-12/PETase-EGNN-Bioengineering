@@ -1,0 +1,13 @@
+WT_200_s2: 2000 frames, 200.0 ns total; analysing 1950 frames after 5.0 ns
+
+RMSD (backbone)           2.18 +/- 0.21 A   (max 2.76; drift +0.002 A/ns)
+Radius of gyration        17.24 +/- 0.09 A
+SASA                      111.8 nm^2
+RMSF (mean / max)         1.09 / 7.88 A (max at real position 29)
+Ser OG - His NE2          7.00 +/- 1.51 A
+His ND1 - Asp OD          3.89 +/- 0.80 A
+Triad intact (<= 3.5 A)   6% of frames
+
+Wrote WT_200_s2_timeseries.csv, WT_200_s2_rmsf.csv, WT_200_s2_summary.json in /home/exouser/md/analysis200/WT_200_s2
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)

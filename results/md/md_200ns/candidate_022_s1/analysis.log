@@ -1,0 +1,13 @@
+candidate_022_s1: 300 frames, 30.0 ns total; analysing 250 frames after 5.0 ns
+
+RMSD (backbone)           2.44 +/- 0.25 A   (max 2.76; drift +0.023 A/ns)
+Radius of gyration        17.32 +/- 0.08 A
+SASA                      112.0 nm^2
+RMSF (mean / max)         1.20 / 7.89 A (max at real position 29)
+Ser OG - His NE2          3.17 +/- 0.57 A
+His ND1 - Asp OD          2.84 +/- 0.12 A
+Triad intact (<= 3.5 A)   80% of frames
+
+Wrote candidate_022_s1_timeseries.csv, candidate_022_s1_rmsf.csv, candidate_022_s1_summary.json in /home/exouser/md/analysis200/candidate_022_s1
+dcdplugin) detected standard 32-bit DCD file of native endianness
+dcdplugin) CHARMM format DCD file (also NAMD 2.1 and later)
