@@ -36,7 +36,7 @@ def logfile(job):
 def run(job):
     out = os.path.join(base, "runs", job["name"])
     os.makedirs(out, exist_ok=True)
-    cmd = [sys.executable, os.path.join(base, "run_md.py"), "--pdb", os.path.join(base, "inputs", job["pdb"]),
+    cmd = [sys.executable, os.path.join(base, job.get("script", "run_md.py")), "--pdb", os.path.join(base, "inputs", job["pdb"]),
            "--out-dir", out, "--name", job["name"], "--ns", str(job["ns"]), "--seed", str(job["seed"])] + job.get("extra", [])
     t0 = time.time()
     with open(logfile(job), "a") as lf:
