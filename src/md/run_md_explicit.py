@@ -48,7 +48,7 @@ n_water = sum(1 for r in topology.residues() if r.name in ("HOH", "WAT"))
 
 system = ff.createSystem(topology, nonbondedMethod=app.PME, nonbondedCutoff=1.0 * unit.nanometer,
                          constraints=app.HBonds, hydrogenMass=1.5 * unit.amu)
-restraint = mm.CustomExternalForce("0.5*k*((x-x0)^2+(y-y0)^2+(z-z0)^2)")
+restraint = mm.CustomExternalForce("0.5*k*periodicdistance(x,y,z,x0,y0,z0)^2")
 restraint.addGlobalParameter("k", 0.0)
 for n in ("x0", "y0", "z0"):
     restraint.addPerParticleParameter(n)
