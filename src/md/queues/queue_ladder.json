@@ -1,0 +1,722 @@
+[
+ {
+  "name": "WT_T625_nvt_s1",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "WT NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T625_nvt_s1",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "FAST NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T625_nvt_s1",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "057 NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T600_nvt_s1",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "WT NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T600_nvt_s1",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "FAST NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T600_nvt_s1",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "057 NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T575_nvt_s1",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "WT NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T575_nvt_s1",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "FAST NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T575_nvt_s1",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 1,
+  "ns": 30.0,
+  "role": "057 NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T625_nvt_s2",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "WT NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T625_nvt_s2",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "FAST NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T625_nvt_s2",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "057 NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T600_nvt_s2",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "WT NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T600_nvt_s2",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "FAST NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T600_nvt_s2",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "057 NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T575_nvt_s2",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "WT NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T575_nvt_s2",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "FAST NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T575_nvt_s2",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 2,
+  "ns": 30.0,
+  "role": "057 NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T625_nvt_s3",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "WT NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T625_nvt_s3",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "FAST NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T625_nvt_s3",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "057 NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T600_nvt_s3",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "WT NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T600_nvt_s3",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "FAST NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T600_nvt_s3",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "057 NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T575_nvt_s3",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "WT NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T575_nvt_s3",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "FAST NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T575_nvt_s3",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 3,
+  "ns": 30.0,
+  "role": "057 NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T625_nvt_s4",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "WT NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T625_nvt_s4",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "FAST NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T625_nvt_s4",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "057 NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T600_nvt_s4",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "WT NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T600_nvt_s4",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "FAST NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T600_nvt_s4",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "057 NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T575_nvt_s4",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "WT NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T575_nvt_s4",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "FAST NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T575_nvt_s4",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 4,
+  "ns": 30.0,
+  "role": "057 NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T625_nvt_s5",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "WT NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T625_nvt_s5",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "FAST NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T625_nvt_s5",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "057 NVT 625 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "625.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T600_nvt_s5",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "WT NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T600_nvt_s5",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "FAST NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T600_nvt_s5",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "057 NVT 600 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "600.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "WT_T575_nvt_s5",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "WT NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "FAST_T575_nvt_s5",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "FAST NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ },
+ {
+  "name": "cand057_T575_nvt_s5",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 5,
+  "ns": 30.0,
+  "role": "057 NVT 575 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "575.0",
+   "--ensemble",
+   "nvt",
+   "--dt-fs",
+   "2.0"
+  ]
+ }
+]

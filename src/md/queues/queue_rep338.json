@@ -1,0 +1,212 @@
+[
+ {
+  "name": "WT_T338_npt_s1",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 1,
+  "ns": 200.0,
+  "role": "WT NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "FAST_T338_npt_s1",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 1,
+  "ns": 200.0,
+  "role": "FAST NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "cand057_T338_npt_s1",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 1,
+  "ns": 200.0,
+  "role": "057 NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "WT_T338_npt_s2",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 2,
+  "ns": 200.0,
+  "role": "WT NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "FAST_T338_npt_s2",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 2,
+  "ns": 200.0,
+  "role": "FAST NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "cand057_T338_npt_s2",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 2,
+  "ns": 200.0,
+  "role": "057 NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "WT_T338_npt_s3",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 3,
+  "ns": 200.0,
+  "role": "WT NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "FAST_T338_npt_s3",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 3,
+  "ns": 200.0,
+  "role": "FAST NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "cand057_T338_npt_s3",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 3,
+  "ns": 200.0,
+  "role": "057 NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "WT_T338_npt_s4",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 4,
+  "ns": 200.0,
+  "role": "WT NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "FAST_T338_npt_s4",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 4,
+  "ns": 200.0,
+  "role": "FAST NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "cand057_T338_npt_s4",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 4,
+  "ns": 200.0,
+  "role": "057 NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "WT_T338_npt_s5",
+  "pdb": "control_WT_MDinput.pdb",
+  "seed": 5,
+  "ns": 200.0,
+  "role": "WT NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "FAST_T338_npt_s5",
+  "pdb": "control_FASTPETase_MDinput.pdb",
+  "seed": 5,
+  "ns": 200.0,
+  "role": "FAST NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ },
+ {
+  "name": "cand057_T338_npt_s5",
+  "pdb": "candidate_057_MDinput.pdb",
+  "seed": 5,
+  "ns": 200.0,
+  "role": "057 NPT 338 K",
+  "script": "run_md_explicit.py",
+  "extra": [
+   "--temp",
+   "338.0",
+   "--ensemble",
+   "npt"
+  ]
+ }
+]

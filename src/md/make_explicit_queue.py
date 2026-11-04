@@ -8,6 +8,7 @@ ap.add_argument("--seeds", type=int, nargs="+", default=[1])
 ap.add_argument("--ns", type=float, required=True)
 ap.add_argument("--ensemble", choices=["npt", "nvt"], default="npt")
 ap.add_argument("--pressure-bar", type=float, default=None)
+ap.add_argument("--dt-fs", type=float, default=None)
 ap.add_argument("--out", default="queue_explicit.json")
 args = ap.parse_args()
 
@@ -28,6 +29,7 @@ for seed in args.seeds:
             tag = label.upper() if label.upper() in ("WT",) else ("FAST" if label.upper().startswith("FAST") else f"cand{label.replace('candidate_', '')}")
             extra = ["--temp", str(temp), "--ensemble", args.ensemble]
             if args.pressure_bar is not None: extra += ["--pressure-bar", str(args.pressure_bar)]
+            if args.dt_fs is not None: extra += ["--dt-fs", str(args.dt_fs)]
             jobs.append({"name": f"{tag}_T{int(temp)}_{args.ensemble}_s{seed}", "pdb": pdb, "seed": seed, "ns": args.ns,
                          "role": f"{label} {args.ensemble.upper()} {temp:g} K", "script": "run_md_explicit.py", "extra": extra})
 out = args.out if os.path.isabs(args.out) else os.path.join(d, args.out)
