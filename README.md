@@ -88,13 +88,13 @@ python src/md/run_md_explicit.py   --pdb data/candidate_057_MDinput.pdb   --temp
 ## Quantitative MD Simulation Results (338 K Explicit Solvent)
 ```text
 | Metric | Wild-Type (WT) | FAST-PETase | ResilPET (Candidate 057) |
-| **Triad-Intact Fraction (%)** | 33.72% | 46.42% | **66.08%** |
-| **Native Contacts (Q)** | 94.56% | 92.30% | 94.24% |
-| **Backbone RMSD (Å)** | 1.178 ± 0.216 | 1.640 ± 0.548 | 1.489 ± 0.932 |
-| **Radius of Gyration (Å)** | 16.961 ± 0.053 | 17.055 ± 0.115 | 17.006 ± 0.195 |
-| **SASA (nm²)** | 107.906 ± 0.993 | 109.042 ± 1.807 | 107.872 ± 2.314 |
-| **RMSF (Å)** | 0.797 ± 0.112 | 0.932 ± 0.229 | 0.801 ± 0.234 |
-| **Benchmark Pass Rate (exceeded 58.5% threshold)** | **0/5 seeds** | **1/5 seeds** | **4 / 5 seeds** |
+| Triad-Intact Fraction (%) | 33.72% | 46.42% | 66.08% |
+| Native Contacts (Q) | 94.56% | 92.30% | 94.24% |
+| Backbone RMSD (Å) | 1.178 ± 0.216 | 1.640 ± 0.548 | 1.489 ± 0.932 |
+| Radius of Gyration (Å) | 16.961 ± 0.053 | 17.055 ± 0.115 | 17.006 ± 0.195 |
+| SASA (nm²) | 107.906 ± 0.993 | 109.042 ± 1.807 | 107.872 ± 2.314 |
+| RMSF (Å) | 0.797 ± 0.112 | 0.932 ± 0.229 | 0.801 ± 0.234 |
+| Benchmark Pass Rate (exceeded 58.5% threshold) | 0/5 seeds | 1/5 seeds | 4 / 5 seeds |
 ```
 ## Methodological Safeguards
 
