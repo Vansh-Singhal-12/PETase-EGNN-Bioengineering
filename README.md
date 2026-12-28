@@ -34,7 +34,7 @@ This repository implements a prospective 10-phase computational engineering fram
 
 *Note: The structure below highlights the primary modules and directories of the codebase and does not list all repository files.*
 
-
+```text
 PETase-EGNN-Bioengineering/
 ├── src/                                  # Core Python modules & ML algorithms
 │   └── md/                               # OpenMM MD simulation & trajectory analysis scripts
@@ -42,7 +42,7 @@ PETase-EGNN-Bioengineering/
 ├── checkpoints/                          # Saved EGNN pre-trained and calibrated weights (.pt)
 ├── results/                              # Generated screening outputs, docking data, & trajectory metrics
 └── README.md                             # Repository documentation
-
+```
 
 ## System Requirements and Setup
 
@@ -86,7 +86,7 @@ python src/md/run_md_explicit.py   --pdb data/candidate_057_MDinput.pdb   --temp
 ```
 
 ## Quantitative MD Simulation Results (338 K Explicit Solvent)
-
+```text
 | Metric | Wild-Type (WT) | FAST-PETase | ResilPET (Candidate 057) |
 | **Triad-Intact Fraction (%)** | 33.72% | 46.42% | **66.08%** |
 | **Native Contacts (Q)** | 94.56% | 92.30% | 94.24% |
@@ -95,7 +95,7 @@ python src/md/run_md_explicit.py   --pdb data/candidate_057_MDinput.pdb   --temp
 | **SASA (nm²)** | 107.906 ± 0.993 | 109.042 ± 1.807 | 107.872 ± 2.314 |
 | **RMSF (Å)** | 0.797 ± 0.112 | 0.932 ± 0.229 | 0.801 ± 0.234 |
 | **Benchmark Pass Rate (exceeded 58.5% threshold)** | **0/5 seeds** | **1/5 seeds** | **4 / 5 seeds** |
-
+```
 ## Methodological Safeguards
 
 * **Protocol & Evaluation Locking**: Pre-declared evaluation criteria and simulation success metrics were recorded in the physical lab notebook prior to executing production MD runs to eliminate post-hoc reporting bias.
